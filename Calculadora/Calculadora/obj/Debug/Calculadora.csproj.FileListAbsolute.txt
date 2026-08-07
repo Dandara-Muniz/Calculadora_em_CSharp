@@ -1,0 +1,11 @@
+D:\ds\Calculadora\Calculadora\bin\Debug\Calculadora.exe.config
+D:\ds\Calculadora\Calculadora\bin\Debug\Calculadora.exe
+D:\ds\Calculadora\Calculadora\bin\Debug\Calculadora.pdb
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.AssemblyReference.cache
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.SuggestedBindingRedirects.cache
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.Form1.resources
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.Properties.Resources.resources
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.GenerateResource.cache
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.csproj.CoreCompileInputs.cache
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.exe
+D:\ds\Calculadora\Calculadora\obj\Debug\Calculadora.pdb
